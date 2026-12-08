@@ -1,0 +1,21 @@
+# ⚽ Ahorcado futbolero
+
+El clásico ahorcado, pero con fútbol: adiviná jugadores, clubes, selecciones, estadios y copas de todo el mundo antes de que el muñeco quede colgado del travesaño.
+
+**Jugalo acá:** https://ValenKR0F.github.io/ahorcado-futbolero/
+
+## Cómo se juega
+
+- Elegí una categoría (Jugadores, Clubes, Selecciones, Estadios y copas o Mixto) y un nivel de dificultad.
+- Tocá las letras en pantalla o escribilas con el teclado.
+- Cada error patea una pelota y arma una parte del muñeco. Si se te acaban las vidas o el tiempo, te toca la roja.
+- Si adivinás, hay gol, confeti y puntos. El récord se guarda en tu navegador.
+
+## Niveles
+
+| Nivel | Errores | Tiempo por palabra | Pista | Puntos | Palabras |
+|---|---|---|---|---|---|
+| Fácil | 6 | sin reloj | −5 | ×1 | conocidas |
+| Medio | 5 | 90 s | −10 | ×1,5 | mezcladas |
+| Difícil | 4 | 60 s | −15 | ×2 | difíciles |
+| Leyenda | 3 | 40 s | sin pista | ×3 | difíciles, categoría oculta en Mixto |
